@@ -48,7 +48,7 @@
 		"vite-plugin-devtools-json": "^1.0.0",
 		"vitest": "^3.2.4",
 		"vitest-browser-svelte": "^1.1.0",
-		"wrangler": "^4.43.0"
+		"wrangler": "^4.59.1"
 	},
 	"dependencies": {
 		"@lucide/svelte": "^0.546.0",
